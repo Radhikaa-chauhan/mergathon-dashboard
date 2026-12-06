@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T12:56:42.068Z",
+  "lastUpdated": "2026-12-06T21:07:16.356Z",
   "eventName": "CircuitVerse Mergathon 2025",
   "organization": "CircuitVerse",
   "eventStartDate": "2026-05-22",
@@ -8,7 +8,7 @@
     "totalContributors": 17,
     "totalPrsMerged": 112,
     "totalPrsOpened": 0,
-    "totalIssuesClosed": 1018,
+    "totalIssuesClosed": 1017,
     "totalIssuesOpened": 0,
     "daysElapsed": 10,
     "daysRemaining": 0
@@ -23,10 +23,10 @@
         "Asrani-Aman",
         "aryan7071"
       ],
-      "totalScore": 402,
+      "totalScore": 401,
       "totalPrsMerged": 31,
       "totalPrsOpened": 0,
-      "totalIssuesClosed": 309,
+      "totalIssuesClosed": 308,
       "totalIssuesOpened": 0
     },
     {
@@ -127,10 +127,10 @@
       "prsOpened": 0,
       "prsMerged": 5,
       "issuesOpened": 0,
-      "issuesClosed": 270,
-      "issuesPrClosedScore": 270,
+      "issuesClosed": 269,
+      "issuesPrClosedScore": 269,
       "prsMergedScore": 15,
-      "score": 285,
+      "score": 284,
       "activityLevel": "High",
       "dailyActivity": [
         {
@@ -162,8 +162,8 @@
           "prsOpened": 0,
           "prsMerged": 2,
           "issuesOpened": 0,
-          "issuesClosed": 133,
-          "score": 139
+          "issuesClosed": 132,
+          "score": 138
         },
         {
           "date": "2026-05-26",
@@ -1827,14 +1827,6 @@
           "type": "issue_closed",
           "title": "fix/ReadtimeoutError",
           "url": "https://github.com/CircuitVerse/CircuitVerse/pull/6459",
-          "repo": "CircuitVerse/CircuitVerse",
-          "date": "2026-05-25",
-          "points": 1
-        },
-        {
-          "type": "issue_closed",
-          "title": "Fix: Navbar Features link not navigating to homepage section",
-          "url": "https://github.com/CircuitVerse/CircuitVerse/pull/6440",
           "repo": "CircuitVerse/CircuitVerse",
           "date": "2026-05-25",
           "points": 1
@@ -10856,8 +10848,8 @@
       "prsOpened": 0,
       "prsMerged": 20,
       "issuesOpened": 0,
-      "issuesClosed": 181,
-      "score": 241
+      "issuesClosed": 180,
+      "score": 240
     },
     {
       "date": "2026-05-26",
